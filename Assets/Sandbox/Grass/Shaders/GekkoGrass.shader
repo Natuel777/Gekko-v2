@@ -36,7 +36,7 @@ Shader "Gekko/Grass"
         _Brightness   ("Brillo", Range(0, 2)) = 1
         _FogAmount    ("Cuanto le afecta la niebla", Range(0, 1)) = 1
 
-        // Purificacion por regiones (Assets/_Gekko/Purification). Solo se nota dentro
+        // Purificacion por regiones (Assets/Features/Purification). Solo se nota dentro
         // del area de una PurifyRegion; afuera el pasto queda igual que antes.
         [Header(Purificacion)]
         [HDR] _PurifyCorruptTint ("Tinte corrupto", Color) = (0.80, 0.65, 0.95, 1)
@@ -105,7 +105,7 @@ Shader "Gekko/Grass"
         CBUFFER_END
 
         // Despues del CBUFFER: declara sus propios globales (las esferas de las regiones).
-        #include "Assets/_Gekko/Purification/Shaders/PurifyMask.hlsl"
+        #include "Assets/Features/Purification/Shaders/PurifyMask.hlsl"
 
         float GrassHash21(float2 p)
         {
@@ -215,7 +215,7 @@ Shader "Gekko/Grass"
             #pragma multi_compile_instancing
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
-            #include "Assets/_Gekko/Purification/Shaders/PurifyLook.hlsl"
+            #include "Assets/Features/Purification/Shaders/PurifyLook.hlsl"
 
             struct Attributes
             {

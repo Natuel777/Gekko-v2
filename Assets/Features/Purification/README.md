@@ -4,7 +4,7 @@ La zona se purifica **por partes**. Cada región define un área corrupta. Cuand
 centro y la limpia. Purificar una región no cambia nada en las otras. **Lo que no está dentro de ninguna región se
 ve sano**, así que en el nivel puede haber zonas que nunca estuvieron corruptas.
 
-Escena de ejemplo armada y probada: **`Assets/Scenes/BossLvlOne.unity`** (objetos `PurifyManager`, `Regiones` y
+Escena de ejemplo armada y probada: **`Assets/Scenes/Game/BossLvlOne.unity`** (objetos `PurifyManager`, `Regiones` y
 `Atmosfera`).
 
 ---

@@ -31,7 +31,7 @@ void PurifyLook_float(float3 HealthyColor, float Mask, float Edge,
 //  RestoreMode = 1  material YA corrupto (arte pintado): se ve tal cual y, donde pasó la onda, se multiplica por
 //                   RestoreTint para volver al color sano. Fuera de las regiones queda corrupto como está.
 //  Sin regiones en la escena (PurifyManager ausente) devuelve el color sin cambios en los dos modos.
-#include "Assets/_Gekko/Purification/Shaders/PurifyMask.hlsl"
+#include "Assets/Features/Purification/Shaders/PurifyMask.hlsl"
 
 void PurifySurface_float(float3 Color, float3 WorldPos, float NoiseScale, float NoiseAmount,
                          float3 CorruptTint, float CorruptSaturation, float CorruptDarken,

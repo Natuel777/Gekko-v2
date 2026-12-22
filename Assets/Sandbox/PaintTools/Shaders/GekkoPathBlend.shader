@@ -59,7 +59,7 @@ Shader "Gekko/Path Blend"
         _LightWrap  ("Wrap de luz", Range(0, 1)) = 0.4
         _BandSmooth ("Suavidad de la banda", Range(0.01, 0.5)) = 0.25
 
-        // Purificacion por regiones (Assets/_Gekko/Purification). Solo se nota dentro
+        // Purificacion por regiones (Assets/Features/Purification). Solo se nota dentro
         // del area de una PurifyRegion: afuera, y en escenas sin PurifyManager, el piso
         // se ve exactamente igual que antes.
         [Header(Purificacion)]
@@ -215,8 +215,8 @@ Shader "Gekko/Path Blend"
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DBuffer.hlsl"
-            #include "Assets/_Gekko/Purification/Shaders/PurifyMask.hlsl"
-            #include "Assets/_Gekko/Purification/Shaders/PurifyLook.hlsl"
+            #include "Assets/Features/Purification/Shaders/PurifyMask.hlsl"
+            #include "Assets/Features/Purification/Shaders/PurifyLook.hlsl"
 
             TEXTURE2D(_BaseTex);    SAMPLER(sampler_BaseTex);
             TEXTURE2D(_Tex1);       SAMPLER(sampler_Tex1);

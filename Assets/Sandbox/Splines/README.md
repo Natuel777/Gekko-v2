@@ -14,4 +14,4 @@ a los niveles.
   (agrandar un knot no mueve el radio del knot vecino) y punta en pico en uno o ambos extremos
   (`Taper Ends` en el Inspector).
 
-Escena de prueba: `Assets/Scenes/Pruebas/SplinesTest.unity`.
+Escena de prueba: `Assets/Scenes/Dev/SplinesTest.unity`.

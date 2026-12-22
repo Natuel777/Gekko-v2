@@ -1,4 +1,4 @@
-// Agua estilizada para rios hechos con SplineRiver (Assets/_RiverSandbox/Runtime/SplineRiver.cs).
+// Agua estilizada para rios hechos con SplineRiver (Assets/Sandbox/River/Runtime/SplineRiver.cs).
 //
 // Pensado para la malla que genera SplineRiver:
 //   uv0 = (offset lateral en metros desde el centro, distancia recorrida en metros)
@@ -127,7 +127,7 @@ Shader "Gekko/River Stylized"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareOpaqueTexture.hlsl"
             // Sistema de purificacion del proyecto: mismas globales (las sube PurifyManager) y mismo look que el resto.
-            #include "Assets/_Gekko/Purification/Shaders/PurifyLook.hlsl"
+            #include "Assets/Features/Purification/Shaders/PurifyLook.hlsl"
 
             #define RIVER_MAX_RIPPLES 16
 

@@ -33,7 +33,7 @@ Todo el sistema tiene que estar pensado para N regiones desde el principio. Si e
 - **Leer** escenas y prefabs (`.unity`, `.prefab`) para inventariarlos está bien. **Editarlos a mano no.** Tampoco `.shadergraph`, `.mat` ni `.asset`: son YAML/JSON frágiles. Todo lo que haya que tocar en el editor, escribilo como **pasos manuales** para que los haga una persona.
 - La lógica de shader va en **archivos `.hlsl`** que se usan desde un nodo **Custom Function** de Shader Graph (modo *File*).
 - **No modifiques scripts existentes** sin antes mostrar qué cambiarías y por qué. Preferí engancharte por eventos (`UnityEvent` / `event Action`).
-- Código nuevo en `Assets/_Gekko/Purification/` (Scripts, Shaders, Editor), namespace `Gekko.Purification`. Si el proyecto ya usa otra convención, seguí la del proyecto y avisá.
+- Código nuevo en `Assets/Features/Purification/` (Scripts, Shaders, Editor), namespace `Gekko.Purification`. Si el proyecto ya usa otra convención, seguí la del proyecto y avisá.
 - Sin dependencias nuevas. DOTween solo si ya está instalado; si no, corrutinas + `AnimationCurve`.
 - Comentarios y campos del Inspector en **español**, con `[Tooltip]` en todo campo serializado.
 - Si algo de esta guía no encaja con lo que encontraste en el proyecto, **no lo fuerces**: avisá y proponé una alternativa.
@@ -270,7 +270,7 @@ Si las regiones tienen orden fijo, una región puede tener `List<PurifyRegion> r
 - **`Editor/PurifyDebugWindow.cs`:** lista de regiones con un slider de progreso cada una para previsualizar **en Edit Mode**, botones "Purificar todo / Resetear todo" (solo para debug), y un contador de objetos reactivos por región.
 - **Validador:** botón que revisa la escena y avisa de reactivos fuera de toda región, regiones solapadas, `regionId` duplicados y nodos por encima del máximo.
 - **Rendimiento:** nada de `GetComponent`/`Find` en `Update`, IDs de shader cacheados, reactivos deshabilitados después de disparar, el array global solo se sube cuando algo cambia.
-- **README** en `Assets/_Gekko/Purification/README.md`: cómo agregar una región nueva en pocos pasos.
+- **README** en `Assets/Features/Purification/README.md`: cómo agregar una región nueva en pocos pasos.
 
 ---
 

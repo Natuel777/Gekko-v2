@@ -61,8 +61,8 @@ Shader "Gekko/Purification/Debug Mascara"
             #pragma multi_compile_fog
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
-            #include "Assets/_Gekko/Purification/Shaders/PurifyMask.hlsl"
-            #include "Assets/_Gekko/Purification/Shaders/PurifyLook.hlsl"
+            #include "Assets/Features/Purification/Shaders/PurifyMask.hlsl"
+            #include "Assets/Features/Purification/Shaders/PurifyLook.hlsl"
 
             TEXTURE2D(_BaseMap);
             SAMPLER(sampler_BaseMap);
