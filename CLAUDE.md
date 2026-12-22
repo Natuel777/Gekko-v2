@@ -53,6 +53,15 @@ Mover/renombrar siempre conservando el `.meta` (los GUID no se pierden) y verifi
 | `Sandbox/` | Experimentos (Clouds, Grass, PaintTools, River, Splines, Iara, ProceduralGecko) |
 | `ThirdParty/` | Assets/paquetes de terceros: no editar (SplineTerrain, TextMeshPro, FolderColor, Polybrush...) |
 
+### Convenciones de nombres y jerarquía
+
+- **Archivos de arte** (sin espacios ni paréntesis): materiales `M_`, texturas `T_`, modelos `SM_`, animaciones `A_`, animators `AC_`,
+  shaders `S_`/`SG_`. Los prefabs no llevan prefijo, solo sin espacios.
+- **Jerarquía de escena**: los objetos raíz se agrupan en `--- MANAGERS ---`, `--- CAMERAS ---`, `--- LIGHTING ---`,
+  `--- ENVIRONMENT ---`, `--- GAMEPLAY ---`, `--- CINEMATICS ---`, `--- UI ---` (contenedores vacíos en el origen). Los objetos con
+  `DontDestroyOnLoad` (GameManager, SaveManager, AudioManager, LevelStats, fábricas) quedan en la raíz: solo funciona en raíz.
+- **Resources/**: solo lo que el código carga con `Resources.Load` (`Resources/UI/Screens/`). Nada más.
+
 ## Architecture
 
 ### Hybrid MonoBehaviour / plain-C#-class pattern

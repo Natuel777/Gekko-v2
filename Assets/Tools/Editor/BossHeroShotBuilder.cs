@@ -27,8 +27,8 @@ public static class BossHeroShotBuilder
     const string ScenePath = "Assets/Scenes/Game/LvlOne.unity";
     const string SourceTimelinePath = "Assets/Art/Cinematics/Timeline/BossLvlOne_CombatReveal_UnaCamara.playable";
     const string NewTimelinePath = "Assets/Art/Cinematics/Timeline/LvlOne_BossReveal_Contrapicado.playable";
-    const string HeroClipPath = "Assets/Art/Cinematics/Timeline/LvlOne_BossReveal_Contrapicado_Anim.anim";
-    const string TourClipPath = "Assets/Art/Cinematics/Timeline/LvlOne_BossReveal_Nucleos_Anim.anim";
+    const string HeroClipPath = "Assets/Art/Cinematics/Timeline/A_LvlOne_BossReveal_Contrapicado_Anim.anim";
+    const string TourClipPath = "Assets/Art/Cinematics/Timeline/A_LvlOne_BossReveal_Nucleos_Anim.anim";
     const string FontPath = "Assets/Art/UI/Fonts/MilkyNice SDF.asset";
 
     const string DirectorPath = "BossZone/Boss/BossLvlOne/CombatReveal-Cinmematic/CombatSplitCams/TIMELINE TriggerFight";

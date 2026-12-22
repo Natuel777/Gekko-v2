@@ -23,7 +23,7 @@ public static class BossCombatRevealOneCamera
     const string ScenePath = "Assets/Scenes/BossLvlOne.unity";
     const string SourceTimelinePath = "Assets/Art/Cinematics/Timeline/CombatReveal.playable";
     const string NewTimelinePath = "Assets/Art/Cinematics/Timeline/BossLvlOne_CombatReveal_UnaCamara.playable";
-    const string ClipPath = "Assets/Art/Cinematics/Timeline/BossLvlOne_CombatReveal_UnaCamara_Anim.anim";
+    const string ClipPath = "Assets/Art/Cinematics/Timeline/A_BossLvlOne_CombatReveal_UnaCamara_Anim.anim";
     const string DirectorName = "TIMELINE TriggerFight";
     const string CameraName = "CM_CombatReveal_UnaCamara";
     static readonly string[] SpotNames = { "CinemachineCamera", "CinemachineCamera (1)", "CinemachineCamera (2)", "CinemachineCamera (3)" };
