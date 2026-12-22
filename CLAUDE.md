@@ -27,7 +27,7 @@ collectibles. There is no CI, build script, or test suite in this repo — all w
 - `Gekko-v2.slnx` and `Gekko.slnx` are Unity-generated solution files listing the compiled assemblies. There is no
   dedicated `.asmdef` for `Assets/Scripts` — nearly all gameplay code compiles into the default `Assembly-CSharp`
   assembly. The only custom assembly definitions are `SplineTerrain.Runtime`/`SplineTerrain.Editor` under
-  `Assets/Spline Terrain/`.
+  `Assets/ThirdParty/SplineTerrain/`.
 - No automated tests exist (`com.unity.test-framework` is a dependency but unused). Validate gameplay changes by
   reasoning through the code and, where possible, describing how to verify in the Editor — don't claim a behavior
   was tested unless it actually was.
@@ -35,6 +35,23 @@ collectibles. There is no CI, build script, or test suite in this repo — all w
   well-understood tweak (e.g. a serialized field value). Prefer making behavior changes in `.cs` files.
 - Comments and log messages in the existing codebase are frequently in Spanish (e.g. `Debug.Log($"Checkpoint...")`,
   code comments explaining respawn logic). Match the existing language when editing a file that already uses it.
+
+## Organización de `Assets/`
+
+Regla: nada suelto en la raíz de `Assets/`. Nombres en inglés, PascalCase, sin espacios ni tildes en carpetas nuevas.
+Mover/renombrar siempre conservando el `.meta` (los GUID no se pierden) y verificando con `unity recompile`.
+
+| Carpeta | Contenido |
+|---|---|
+| `Art/` | Todo el arte, **por tipo y luego por categoría**: `Models/`, `Materials/`, `Textures/`, `Shaders/`, `Animation/`, `VFX/` (Particles, Decals, Graphs, Sprites), `UI/` (+`Fonts/`), `Characters/`, `Environment/`, `Props/`, `Levels/`, `Cinematics/` |
+| `Prefabs/` | Prefabs de gameplay por categoría (`NPCs`, `Platforms`, `Props`, `Cameras`, `UI`...) |
+| `Scenes/` | `Game/` (build), `Templates/`, `Dev/` (pruebas), `Data/` (lighting/volume de escenas) |
+| `Scripts/` | Código de juego (`Core/` para utilidades sueltas, `Misc/` para scripts que estaban dentro de carpetas de arte) |
+| `Audio/`, `Data/`, `Settings/`, `Resources/` | Audio, ScriptableObjects/PhysicMaterials, URP, assets cargados por `Resources.Load` |
+| `Features/` | Módulos autocontenidos (script + shader + editor), p. ej. `Purification/` |
+| `Tools/` | Herramientas de Editor propias (`GekkoTools/`, `Editor/`) |
+| `Sandbox/` | Experimentos (Clouds, Grass, PaintTools, River, Splines, Iara, ProceduralGecko) |
+| `ThirdParty/` | Assets/paquetes de terceros: no editar (SplineTerrain, TextMeshPro, FolderColor, Polybrush...) |
 
 ## Architecture
 

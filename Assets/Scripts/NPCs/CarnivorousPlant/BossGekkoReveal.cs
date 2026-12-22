@@ -166,7 +166,7 @@ public class BossGekkoReveal : MonoBehaviour
         Physics.SyncTransforms();
     }
 
-    // Mismo patrón que CorruptedPlant (Assets/_Gekko/Purification): anima _Dissolve en instancias de material
+    // Mismo patrón que CorruptedPlant (Assets/Features/Purification): anima _Dissolve en instancias de material
     // si el material purificado lo tiene; si no, encoge el objeto hasta desaparecer.
     private IEnumerator DissolvePlant()
     {
