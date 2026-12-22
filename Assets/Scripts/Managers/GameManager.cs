@@ -56,7 +56,7 @@ public class GameManager : MonoBehaviour , IGameManager
     // Triggered by FinishLevelTrigger when the ending cinematic finishes (or is skipped).
     private void ShowFinishScreen()
     {
-        var screenFinish = Instantiate(Resources.Load<ScreenFinishLevel>("Canvas_Finish"));
+        var screenFinish = Instantiate(Resources.Load<ScreenFinishLevel>("UI/Screens/Canvas_Finish"));
         ScreenManager.Instance.Push(screenFinish);
         Cursor.lockState = CursorLockMode.Confined;
     }
@@ -101,7 +101,7 @@ public class GameManager : MonoBehaviour , IGameManager
     {
         checkpointManager.InitializeDebugLevelsDictionary(_levels);
 
-        _screenPause = Instantiate(Resources.Load<ScreenPause>("Canvas_Pause"));
+        _screenPause = Instantiate(Resources.Load<ScreenPause>("UI/Screens/Canvas_Pause"));
         _screenPause.Initialize();
         _screenPause.gameObject.SetActive(false);
         DontDestroyOnLoad(_screenPause.gameObject);

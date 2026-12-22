@@ -6,7 +6,7 @@ namespace Gekko.Tools.EditorTools
 {
     /// <summary>
     /// Herramienta de UN SOLO USO: aplica a los jugadores de la escena abierta el mismo recentrado de pivote
-    /// que ya tiene Assets/Prefabs/pj.prefab.
+    /// que ya tiene Assets/Prefabs/Player/pj.prefab.
     ///
     /// Por que existe: el pivote de 'pj' (el origen de la raiz) estaba ~0.25 adelantado respecto del centro
     /// de los 4 apoyos del cuerpo, asi que al girar el gecko pivotaba sobre las manos y la cola barria de mas.

@@ -307,7 +307,7 @@ public static class LvlOneAmbientacionBuilder
             AssetDatabase.CreateAsset(m, p);
         }
 
-        var tex = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Art/VFX/Particles/Materials&Textures/T_Particleleaves.png");
+        var tex = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Art/Textures/VFX/T_Particleleaves.png");
         m.SetTexture("_BaseMap", tex);
         if(m.HasProperty("_MainTex")) m.SetTexture("_MainTex", tex);
         m.SetColor("_BaseColor", new Color(1f, 1f, 1f, 1f));

@@ -42,13 +42,13 @@ public class ScreenManager : MonoBehaviour
 
     public void Push(string resource)
     {
-        var go = Instantiate(Resources.Load<Screens>(resource));
+        var go = Instantiate(Resources.Load<Screens>("UI/Screens/" + resource));
 
         Push(go.GetComponent<IScreen>());
     }
     public IScreen PushAndGet(string resource)
     {
-        var go = Instantiate(Resources.Load<Screens>(resource));
+        var go = Instantiate(Resources.Load<Screens>("UI/Screens/" + resource));
         Push(go.GetComponent<IScreen>());
         return go.GetComponent<IScreen>();
     }
